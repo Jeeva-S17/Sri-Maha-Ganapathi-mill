@@ -1,8 +1,8 @@
-const CACHE_NAME = "smg-mill-v5";
+const CACHE_NAME = "smg-mill-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./css/style.css?v=4",
+  "./css/style.css?v=5",
   "./js/main.js?v=4",
   "./manifest.json",
   "./images/icon-192.png",
