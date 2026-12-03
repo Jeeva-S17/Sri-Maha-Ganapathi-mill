@@ -11,7 +11,10 @@ const translations = {
     nav_home: "Home",
     nav_products: "Products",
     nav_story: "Our story",
+    nav_mill: "Our Mill",
+    nav_faq: "FAQ",
     nav_enquire: "Enquire",
+    btn_install_app: "📲 Install App",
 
     /* Hero & Editorial Band */
     hero_pill_badge: "ESTABLISHED 1985 · MUTHUPETTAI",
@@ -31,6 +34,9 @@ const translations = {
     products_eyebrow: "BROWSE THE RANGE",
     products_title: "Products",
     products_view_details: "View details →",
+    search_ph: "Search flours, oils, spices... (e.g., ragi, nallennai, மஞ்சள்)",
+    search_empty: "No matching products found. Try another keyword or view all products.",
+    search_reset: "Show All Products",
     cat_all: "All Products",
     cat_oil: "Mara Chekku Oils",
     cat_flour: "Flours & Grains",
@@ -38,6 +44,8 @@ const translations = {
     cat_spice: "Spices & Masala",
     cat_special: "Specials",
     btn_enquire: "Enquire Now",
+    btn_add_list: "+ Add to List",
+    btn_added_list: "✓ Added",
     modal_pack_label: "Available Packs",
     modal_whatsapp_btn: "Order on WhatsApp",
 
@@ -188,7 +196,52 @@ const translations = {
     /* Footer */
     footer_about: "Muthupettai's trusted traditional stone-ground flour mill since 1985. Delivering unadulterated freshness and time-tested quality for your family's daily cooking.",
     footer_quick_links: "Quick Navigation",
-    footer_products: "Popular Items"
+    footer_products: "Popular Items",
+
+    /* Mill Gallery & Process */
+    mill_eyebrow: "INSIDE OUR MILL",
+    mill_title: "Traditional Craft & Purity Process",
+    mill_subtitle: "From carefully cleaned whole grains and sun-dried spices to slow stone grinding and wooden Mara Chekku oil extraction.",
+    step1_title: "Clean & Sun-Dry",
+    step1_desc: "Whole grains, chillies, and oilseeds are hand-sorted and naturally sun-dried before milling.",
+    step2_title: "Stone & Wooden Chekku",
+    step2_desc: "Low-heat stone grinding and traditional wooden Mara Chekku retain natural oils, vitamins, and aroma.",
+    step3_title: "Fresh Daily Packing",
+    step3_desc: "Ground and pressed fresh daily in small batches with zero chemicals, bleaching, or preservatives.",
+    gal1_title: "Stone Flour Grinding Unit",
+    gal1_desc: "Slow stone milling keeps flours cool, soft, and nutrient-rich.",
+    gal2_title: "Wooden Mara Chekku Press",
+    gal2_desc: "Cold-pressed extraction preserves authentic taste and antioxidants.",
+    gal3_title: "Unrefined Chekku Oils",
+    gal3_desc: "Freshly extracted coconut, sesame, and groundnut oils bottled pure.",
+    gal4_title: "Aromatic Spice Milling",
+    gal4_desc: "Single-batch chilli, turmeric, coriander, and signature sambar blends.",
+
+    /* FAQ */
+    faq_badge: "COMMON QUESTIONS",
+    faq_title: "Frequently Asked Questions",
+    faq1_q: "Can we bring our own coconut, sesame, or chillies for custom milling?",
+    faq1_a: "Yes! We do custom stone grinding and Mara Chekku oil extraction for your own sun-dried chilli, coriander, rice, wheat, coconut, sesame (ellu), and groundnut stocks.",
+    faq2_q: "What is the minimum quantity for custom grinding or oil pressing?",
+    faq2_a: "For flours and spices, you can bring as little as 1 kg. For Mara Chekku oil extraction (coconut, sesame, groundnut), we recommend at least 5–10 kg of dried kernel/seeds for best oil yield.",
+    faq3_q: "How long do Mara Chekku oils and fresh flours stay fresh?",
+    faq3_a: "Since we add zero preservatives, stone-ground flours stay freshest for 3–4 weeks in an airtight container. Unrefined Mara Chekku oils stay fresh for 4–6 months in a cool, dry place away from direct sunlight.",
+    faq4_q: "Do you take bulk orders for hotels, weddings, and temple functions?",
+    faq4_a: "Yes, we regularly supply fresh flours, sambar powder, and pure Mara Chekku oils in bulk (5kg / 5L and custom packs) to hotels, caterers, and family functions in and around Muthupettai.",
+    faq5_q: "How can I check today's fresh stock or place an enquiry?",
+    faq5_a: "Add your required items to the Enquiry List above or message us directly on WhatsApp (+91 97504 93150). We confirm today's fresh batch availability and readiness quickly.",
+
+    /* Contact, Basket & Modal */
+    btn_open_maps: "Open in Google Maps →",
+    basket_title: "🧺 Your Enquiry List",
+    basket_clear: "Clear All",
+    modal_pack_label: "Available Packs",
+    modal_whatsapp_btn: "Order on WhatsApp",
+    modal_process_lbl: "Method:",
+    modal_benefit_lbl: "Benefits:",
+    modal_storage_lbl: "Storage:",
+    modal_select_pack: "Pack Size",
+    modal_qty_lbl: "Qty"
   },
 
   ta: {
@@ -197,7 +250,10 @@ const translations = {
     nav_home: "முகப்பு",
     nav_products: "பொருட்கள்",
     nav_story: "எங்கள் கதை",
+    nav_mill: "எங்கள் ஆலை",
+    nav_faq: "கேள்விகள்",
     nav_enquire: "விசாரணை",
+    btn_install_app: "📲 ஆப்பை நிறுவு",
 
     /* Hero & Editorial Band */
     hero_pill_badge: "1985 முதல் · முத்துப்பேட்டை",
@@ -217,6 +273,9 @@ const translations = {
     products_eyebrow: "பொருட்களைக் காண்க",
     products_title: "பொருட்கள்",
     products_view_details: "விவரங்களைக் காண்க →",
+    search_ph: "மாவு, எண்ணெய், மசாலா தேடுங்கள்... (எ.கா: ராகி, நல்லெண்ணெய்)",
+    search_empty: "பொருந்தும் பொருட்கள் கிடைக்கவில்லை. வேறு வார்த்தையை முயற்சிக்கவும்.",
+    search_reset: "அனைத்து பொருட்களையும் காட்டு",
     cat_all: "அனைத்தும்",
     cat_oil: "மரச்செக்கு எண்ணெய்",
     cat_flour: "மாவுகள் & தானியங்கள்",
@@ -224,6 +283,8 @@ const translations = {
     cat_spice: "மசாலா & பொடிகள்",
     cat_special: "சிறப்பு வகைகள்",
     btn_enquire: "விசாரிக்க",
+    btn_add_list: "+ பட்டியலில் சேர்",
+    btn_added_list: "✓ சேர்க்கப்பட்டது",
     modal_pack_label: "கிடைக்கும் அளவுகள்",
     modal_whatsapp_btn: "வாட்ஸ்அப்பில் ஆர்டர் செய்ய",
 
@@ -374,7 +435,52 @@ const translations = {
     /* Footer */
     footer_about: "1985 முதல் முத்துப்பேட்டையில் உங்கள் நம்பகமான பாரம்பரிய கல் அரைப்பு மாவு & ஆயில் ஆலை. குடும்ப சமையலுக்கு தூய, புதிய மாவுகள் மற்றும் செக்கு எண்ணெய்களை வழங்குகிறோம்.",
     footer_quick_links: "விரைவு இணைப்புகள்",
-    footer_products: "பிரபலமான பொருட்கள்"
+    footer_products: "பிரபலமான பொருட்கள்",
+
+    /* Mill Gallery & Process */
+    mill_eyebrow: "எங்கள் ஆலைக்குள்",
+    mill_title: "பாரம்பரிய தயாரிப்பு & தூய்மை முறை",
+    mill_subtitle: "சுத்தம் செய்யப்பட்ட முழு தானியங்கள் மற்றும் வெயிலில் உலர்த்திய மசாலாக்கள் முதல் மெதுவான கல் அரைப்பு மற்றும் மரச்செக்கு எண்ணெய் வரை.",
+    step1_title: "சுத்தம் & வெயில் உலர்த்தல்",
+    step1_desc: "முழு தானியங்கள், மிளகாய் மற்றும் எண்ணெய் வித்துக்கள் கைகளால் சுத்தம் செய்யப்பட்டு இயற்கையாக வெயிலில் உலர்த்தப்படுகின்றன.",
+    step2_title: "கல் அரைப்பு & மரச்செக்கு",
+    step2_desc: "குறைந்த வெப்பத்தில் கல் அரைப்பு மற்றும் பாரம்பரிய மரச்செக்கு இயற்கை எண்ணெய், வைட்டமின் மற்றும் நறுமணத்தை பாதுகாக்கிறது.",
+    step3_title: "தினசரி புதிய பேக்கிங்",
+    step3_desc: "ரசாயனம் அல்லது பதப்படுத்திகள் இன்றி தினமும் சிறிய அளவில் புதிதாக அரைத்து பேக் செய்யப்படுகிறது.",
+    gal1_title: "கல் அரைப்பு மாவு இயந்திரம்",
+    gal1_desc: "மெதுவான கல் அரைப்பு மாவை குளிர்ச்சியாகவும், மென்மையாகவும், சத்துடனும் வைத்திருக்கும்.",
+    gal2_title: "பாரம்பரிய மரச்செக்கு ஆலை",
+    gal2_desc: "குளிர் அழுத்த முறை இயற்கை சுவை மற்றும் ஆன்டிஆக்ஸிடன்ட்களை பாதுகாக்கிறது.",
+    gal3_title: "தூய செக்கு எண்ணெய்கள்",
+    gal3_desc: "புதிதாக ஆட்டப்பட்ட தேங்காய், நல்லெண்ணெய் மற்றும் கடலை எண்ணெய் சுத்தமாக பாட்டில் செய்யப்படுகிறது.",
+    gal4_title: "நறுமண மசாலா அரைப்பு",
+    gal4_desc: "தனித்தனியாக அரைக்கப்படும் மிளகாய், மஞ்சள், மல்லி மற்றும் சிறப்பு சாம்பார் பொடி.",
+
+    /* FAQ */
+    faq_badge: "பொதுவான கேள்விகள்",
+    faq_title: "அடிக்கடி கேட்கப்படும் கேள்விகள்",
+    faq1_q: "நாங்களே தேங்காய், எள் அல்லது மிளகாய் கொண்டு வந்தால் அரைத்து/ஆட்டித் தருவீர்களா?",
+    faq1_a: "ஆம்! நீங்கள் கொண்டு வரும் உலர்த்திய மிளகாய், மல்லி, அரிசி, கோதுமை, கொப்பரை தேங்காய், எள் மற்றும் கடலையை உங்கள் கண்முன்னே அரைத்து / மரச்செக்கில் ஆட்டித் தருகிறோம்.",
+    faq2_q: "தனிப்பட்ட அரைவை அல்லது மரச்செக்கு எண்ணெய் ஆட்ட குறைந்தபட்ச அளவு என்ன?",
+    faq2_a: "மாவு மற்றும் மசாலா அரைக்க 1 கிலோ முதல் கொண்டு வரலாம். மரச்செக்கில் எண்ணெய் ஆட்ட (தேங்காய், எள், கடலை) நல்ல எண்ணெய் மகசூலுக்கு குறைந்தது 5–10 கிலோ பரிந்துரைக்கிறோம்.",
+    faq3_q: "மரச்செக்கு எண்ணெய் மற்றும் புதிய மாவுகள் எத்தனை நாட்கள் கெடாமல் இருக்கும்?",
+    faq3_a: "ரசாயனம் சேர்க்காததால் கல் அரைப்பு மாவுகள் காற்று புகாத டப்பாவில் 3–4 வாரங்கள் வரை புதிதாக இருக்கும். மரச்செக்கு எண்ணெய்கள் நிழலான உலர்ந்த இடத்தில் 4–6 மாதங்கள் வரை நன்றாக இருக்கும்.",
+    faq4_q: "முத்துப்பேட்டை சுற்றியுள்ள ஹோட்டல், திருமணம் மற்றும் கோவில் விசேஷங்களுக்கு மொத்த ஆர்டர் எடுக்கிறீர்களா?",
+    faq4_a: "ஆம், முத்துப்பேட்டை மற்றும் சுற்றுவட்டார ஹோட்டல்கள், கேட்டரிங் மற்றும் விசேஷங்களுக்கு 5 கிலோ / 5 லிட்டர் மற்றும் தேவையான அளவுகளில் மொத்தமாக வழங்குகிறோம்.",
+    faq5_q: "இன்றைய புதிய இருப்பை எப்படி தெரிந்துகொள்வது மற்றும் விசாரணை அனுப்புவது?",
+    faq5_a: "மேலே உள்ள பட்டியலில் தேவையான பொருட்களை சேர்த்து அனுப்பலாம் அல்லது +91 97504 93150 என்ற வாட்ஸ்அப் எண்ணில் நேரடியாக தொடர்பு கொள்ளலாம்.",
+
+    /* Contact, Basket & Modal */
+    btn_open_maps: "Google Maps-ல் திறக்க →",
+    basket_title: "🧺 உங்கள் பொருட்கள் பட்டியல்",
+    basket_clear: "அனைத்தையும் நீக்கு",
+    modal_pack_label: "கிடைக்கும் அளவுகள்",
+    modal_whatsapp_btn: "வாட்ஸ்அப்பில் ஆர்டர் செய்ய",
+    modal_process_lbl: "முறை:",
+    modal_benefit_lbl: "நன்மைகள்:",
+    modal_storage_lbl: "சேமிப்பு:",
+    modal_select_pack: "அளவு",
+    modal_qty_lbl: "எண்ணிக்கை"
   }
 };
 
@@ -419,6 +525,10 @@ function applyLanguage(lang) {
   try {
     localStorage.setItem("smg-preferred-lang", lang);
   } catch (e) {}
+
+  /* Re-render dynamic language-dependent UI */
+  if (typeof renderBasket === "function") renderBasket();
+  if (typeof updateStoreStatusBadge === "function") updateStoreStatusBadge();
 }
 
 function initLanguage() {
@@ -523,37 +633,434 @@ function initSmoothScroll() {
 }
 
 /* =============================================================
-   5. Category Filter Pills
+   5. Product Metadata, Search, Filter & Multi-Item Basket
    ============================================================= */
+const PRODUCT_DETAILS = {
+  "Wheat Flour (Atta)": {
+    sizes: ["500g", "1kg", "5kg"],
+    keywords: "atta godhumai chapati roti whole wheat கோதுமை மாவு ஆட்டா",
+    process_en: "Low-RPM traditional stone grinding preserves wheat germ and natural bran.",
+    process_ta: "குறைந்த வேக பாரம்பரிய கல் அரைப்பால் கோதுமைத் தவிடு மற்றும் சத்துக்கள் பாதுகாக்கப்படுகின்றன.",
+    benefits_en: "High dietary fiber, keeps chapatis soft till evening, aids steady energy.",
+    benefits_ta: "அதிக நார்ச்சத்து கொண்டது; சப்பாத்தி மாலை வரை மென்மையாக இருக்கும்.",
+    storage_en: "Store in an airtight container; best used within 3–4 weeks.",
+    storage_ta: "காற்று புகாத டப்பாவில் வைக்கவும்; 3–4 வாரங்களுக்குள் பயன்படுத்துவது சிறந்தது."
+  },
+  "Rice Flour": {
+    sizes: ["500g", "1kg"],
+    keywords: "arisi maavu idiyappam kozhukattai puttu அரிசி மாவு",
+    process_en: "Washed, shade-dried raw rice finely milled for silky-smooth texture.",
+    process_ta: "கழுவி உலர்த்திய பச்சரிசியை நுண்ணியதாக அரைத்து தயாரிக்கப்படுகிறது.",
+    benefits_en: "Naturally gluten-free, light on digestion, ideal for steamed dishes.",
+    benefits_ta: "குளூட்டன் இல்லாதது, எளிதில் செரிமானம் ஆகும், இடியாப்பம்/கொழுக்கட்டைக்கு ஏற்றது.",
+    storage_en: "Keep dry in a sealed jar for up to 1 month.",
+    storage_ta: "உலர்ந்த ஜாரில் 1 மாதம் வரை பாதுகாப்பாக வைக்கலாம்."
+  },
+  "Ragi Flour": {
+    sizes: ["500g", "1kg"],
+    keywords: "kezhvaragu finger millet kool kanji கேழ்வரகு ராகி",
+    process_en: "Cleaned finger millet stone-ground fresh without heat damage.",
+    process_ta: "சுத்தம் செய்யப்பட்ட கேழ்வரகு வெப்பமின்றி கல் அரைப்பில் அரைக்கப்படுகிறது.",
+    benefits_en: "Rich in natural calcium, iron, and fiber; great for diabetics & kids.",
+    benefits_ta: "கால்சியம், இரும்புச்சத்து மற்றும் நார்ச்சத்து நிறைந்தது; குழந்தைகள் முதல் பெரியவர் வரை ஏற்றது.",
+    storage_en: "Store in an airtight container in a cool spot for 3–4 weeks.",
+    storage_ta: "குளிர்ந்த இடத்தில் காற்று புகாத டப்பாவில் 3–4 வாரங்கள் வைத்திருக்கலாம்."
+  },
+  "Idli/Dosa Batter Flour": {
+    sizes: ["500g", "1kg"],
+    keywords: "idli dosa batter urad dal மாவு இட்லி தோசை",
+    process_en: "Balanced ratio of parboiled rice and black gram milled to uniform fineness.",
+    process_ta: "புழுங்கல் அரிசி மற்றும் உளுந்து சரியான விகிதத்தில் அரைத்த கலவை.",
+    benefits_en: "Quick fermentation for fluffy idlis and golden crispy dosas.",
+    benefits_ta: "பஞ்சு போன்ற இட்லி மற்றும் மொறுமொறு தோசை விரைவாக செய்ய உதவும்.",
+    storage_en: "Keep sealed away from moisture; use within 3 weeks.",
+    storage_ta: "ஈரப்பதம் இல்லாமல் மூடி 3 வாரங்களுக்குள் பயன்படுத்தவும்."
+  },
+  "Chilli Powder": {
+    sizes: ["100g", "250g", "500g"],
+    keywords: "milagai thool red chilli guntur காரம் மிளகாய் தூள்",
+    process_en: "Sun-dried stemless Guntur chillies ground in cool batches with zero artificial colour.",
+    process_ta: "வெயிலில் உலர்த்திய குண்டூர் மிளகாய் செயற்கை நிறமி இன்றி அரைக்கப்படுகிறது.",
+    benefits_en: "Rich natural capsaicin, vibrant red colour, and authentic South Indian heat.",
+    benefits_ta: "இயற்கையான சிவப்பு நிறம் மற்றும் அசல் சுவை தருகிறது.",
+    storage_en: "Store in a dry glass or steel container for 4–6 months.",
+    storage_ta: "உலர்ந்த கண்ணாடி அல்லது எவர்சில்வர் டப்பாவில் 4–6 மாதங்கள் வைக்கலாம்."
+  },
+  "Turmeric Powder": {
+    sizes: ["100g", "250g", "500g"],
+    keywords: "manjal thool haldi curcumin மஞ்சள் தூள்",
+    process_en: "High-curcumin Erode/Salem turmeric fingers milled pure with zero fillers.",
+    process_ta: "தரமான மஞ்சள் கிழங்குகள் கலப்படமின்றி தூய்மையாக அரைக்கப்படுகின்றன.",
+    benefits_en: "Natural immunity booster, antibacterial properties, rich earthy aroma.",
+    benefits_ta: "நோய் எதிர்ப்பு சக்தியை அதிகரிக்கும்; இயற்கை கிருமிநாசினி.",
+    storage_en: "Keep tightly closed away from steam for 6 months.",
+    storage_ta: "நீராவி படாதவாறு இறுக்கமாக மூடி 6 மாதங்கள் வரை பயன்படுத்தலாம்."
+  },
+  "Coriander Powder": {
+    sizes: ["100g", "250g", "500g"],
+    keywords: "malli thool dhaniya thaniya மல்லி கொத்தமல்லி தூள்",
+    process_en: "Sun-dried aromatic coriander seeds milled to retain volatile essential oils.",
+    process_ta: "வெயிலில் உலர்த்திய மல்லி விதைகள் நறுமணம் மாறாமல் அரைக்கப்படுகின்றன.",
+    benefits_en: "Cooling for digestion, thickens curries naturally with fresh fragrance.",
+    benefits_ta: "செரிமானத்திற்கு உதவும்; குழம்புக்கு இயற்கை மணமும் சுவையும் தரும்.",
+    storage_en: "Keep airtight in a cool cupboard for 3–4 months.",
+    storage_ta: "குளிர்ந்த இடத்தில் காற்று புகாத டப்பாவில் 3–4 மாதங்கள் வைக்கலாம்."
+  },
+  "Multigrain Flour": {
+    sizes: ["500g", "1kg"],
+    keywords: "sathu maavu health mix multigrain சத்து மாவு பல தானிய",
+    process_en: "Nutritious blend of wheat, ragi, jowar, and bajra stone-milled together.",
+    process_ta: "கோதுமை, ராகி, சோளம் மற்றும் கம்பு சேர்த்து கல் அரைப்பில் தயாரிக்கப்பட்டது.",
+    benefits_en: "Balanced protein, complex carbs, and high fiber for wholesome meals.",
+    benefits_ta: "புரதம் மற்றும் நார்ச்சத்து நிறைந்த முழுமையான தினசரி உணவு.",
+    storage_en: "Best consumed within 3–4 weeks in an airtight container.",
+    storage_ta: "3–4 வாரங்களுக்குள் காற்று புகாத டப்பாவில் வைத்து பயன்படுத்தவும்."
+  },
+  "Besan (Gram Flour)": {
+    sizes: ["250g", "500g", "1kg"],
+    keywords: "kadalai maavu chickpea bajji pakora கடலை மாவு",
+    process_en: "Pure chana dal finely milled for silky batter consistency without lumps.",
+    process_ta: "தரமான கடலைப்பருப்பு கட்டி தட்டாமல் மென்மையாக அரைக்கப்படுகிறது.",
+    benefits_en: "High plant protein, great for snacks, sweets, and natural skin care.",
+    benefits_ta: "தாவர புரதம் நிறைந்தது; பஜ்ஜி, இனிப்பு மற்றும் சரும பராமரிப்புக்கும் சிறந்தது.",
+    storage_en: "Store airtight in a cool dry place for 1–2 months.",
+    storage_ta: "உலர்ந்த இடத்தில் 1–2 மாதங்கள் வரை பாதுகாப்பாக வைக்கலாம்."
+  },
+  "Sambar Powder": {
+    sizes: ["100g", "250g", "500g"],
+    keywords: "sambar podi masala kuzhambu சாம்பார் பொடி",
+    process_en: "40-year family recipe of roasted spices, pulses, and herbs ground fresh.",
+    process_ta: "40 ஆண்டுகால பாரம்பரிய முறையில் வறுத்த மசாலா மற்றும் பருப்பு வகைகள் அரைத்த கலவை.",
+    benefits_en: "No added colour or preservatives; delivers authentic homestyle Tamil sambar taste.",
+    benefits_ta: "நிறமி இல்லாமல் வீட்டுச் சாம்பார் சுவையைத் தரும் தனித்துவ மசாலா.",
+    storage_en: "Store tightly sealed for 3–4 months to retain roasted aroma.",
+    storage_ta: "வறுத்த மணம் மாறாமல் இருக்க இறுக்கமாக மூடி 3–4 மாதங்கள் வைக்கலாம்."
+  },
+  "Bajra Flour": {
+    sizes: ["500g", "1kg"],
+    keywords: "kambu maavu pearl millet koozh கம்பு மாவு",
+    process_en: "Whole pearl millet stone-ground fresh in small batches.",
+    process_ta: "முழு கம்பு தானியம் சிறிய அளவுகளில் புதிதாக அரைக்கப்படுகிறது.",
+    benefits_en: "Naturally cooling body food, rich in iron, magnesium, and stamina.",
+    benefits_ta: "உடலுக்கு குளிர்ச்சி தரும்; இரும்புச்சத்து மற்றும் ஆற்றல் நிறைந்தது.",
+    storage_en: "Use within 2–3 weeks for peak freshness and sweetness.",
+    storage_ta: "புதிய சுவைக்கு 2–3 வாரங்களுக்குள் பயன்படுத்துவது சிறந்தது."
+  },
+  "Cumin Powder": {
+    sizes: ["100g", "250g"],
+    keywords: "seeragam jeera cumin சீரக தூள்",
+    process_en: "Aromatic whole cumin seeds milled cool to preserve natural thymol aroma.",
+    process_ta: "நறுமணமிக்க சீரகம் வெப்பமின்றி அரைக்கப்பட்டு இயற்கை மணம் காக்கப்படுகிறது.",
+    benefits_en: "Supports healthy digestion, enhances rasam, buttermilk, and curries.",
+    benefits_ta: "செரிமானத்தை மேம்படுத்தும்; ரசம், மோர் மற்றும் பொரியலுக்கு சிறந்தது.",
+    storage_en: "Keep in a small airtight glass jar for 3–4 months.",
+    storage_ta: "சிறிய கண்ணாடி ஜாரில் காற்று புகாமல் 3–4 மாதங்கள் வைக்கலாம்."
+  },
+  "Coconut Oil (100% Mara Chekku)": {
+    sizes: ["500ml", "1L", "5L"],
+    keywords: "thengai ennai coconut oil mara chekku தேங்காய் எண்ணெய் மரச்செக்கு",
+    process_en: "Cold-pressed in a slow wooden Mara Chekku from sun-dried copra; zero refining.",
+    process_ta: "சூரிய ஒளியில் உலர்த்திய கொப்பரை தேங்காயிலிருந்து மரச்செக்கில் குளிர் அழுத்தத்தில் பிழியப்பட்டது.",
+    benefits_en: "Rich in lauric acid, unbleached, ideal for cooking, baby massage & hair care.",
+    benefits_ta: "லாரிக் அமிலம் நிறைந்தது; சமையல் மற்றும் தலைமுடி பராமரிப்புக்கு 100% தூயது.",
+    storage_en: "Store in a cool, dry place away from sunlight for 5–6 months.",
+    storage_ta: "வெயில் படாத குளிர்ந்த இடத்தில் 5–6 மாதங்கள் வரை வைக்கலாம்."
+  },
+  "Sesame Oil (Mara Chekku)": {
+    sizes: ["500ml", "1L", "5L"],
+    keywords: "nallennai gingelly sesame ellu oil நல்லெண்ணெய் எள் மரச்செக்கு",
+    process_en: "Traditional wooden chekku extraction with palm jaggery (panai vellam) for pure aroma.",
+    process_ta: "பனை வெல்லம் சேர்த்து பாரம்பரிய மரச்செக்கில் எள்ளிலிருந்து பிழியப்பட்ட அசல் நல்லெண்ணெய்.",
+    benefits_en: "High in sesamol antioxidants, healthy fats; great for idli podi, cooking & oil pulling.",
+    benefits_ta: "இயற்கை ஆன்டிஆக்ஸிடன்ட்கள் மற்றும் ஆரோக்கிய கொழுப்புகள் நிறைந்தது.",
+    storage_en: "Keeps fresh for 6 months in a dry bottle away from heat.",
+    storage_ta: "சூடு படாத உலர்ந்த பாட்டிலில் 6 மாதங்கள் வரை கெடாமல் இருக்கும்."
+  },
+  "Groundnut Oil (Mara Chekku)": {
+    sizes: ["1L", "5L"],
+    keywords: "kadalai ennai peanut groundnut oil கடலை எண்ணெய் மரச்செக்கு",
+    process_en: "Handpicked peanuts cold-pressed in wooden chekku and naturally settled (unrefined).",
+    process_ta: "தரமான வேர்க்கடலை மரச்செக்கில் ஆட்டப்பட்டு இயற்கையாக தெளியவைக்கப்படுகிறது.",
+    benefits_en: "Zero cholesterol, high smoke point, natural Vitamin E for everyday frying & cooking.",
+    benefits_ta: "கொலஸ்ட்ரால் இல்லாதது, வைட்டமின் E நிறைந்தது; தினசரி சமையலுக்கு சிறந்தது.",
+    storage_en: "Store sealed away from direct sunlight for 5–6 months.",
+    storage_ta: "வெயில் படாமல் மூடி 5–6 மாதங்கள் வரை பயன்படுத்தலாம்."
+  }
+};
+
+const BASKET_STORAGE_KEY = "smg-enquiry-basket";
+let enquiryBasket = [];
+let activeCategoryFilter = "all";
+let activeSearchQuery = "";
+
+function loadBasket() {
+  try {
+    const raw = localStorage.getItem(BASKET_STORAGE_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    enquiryBasket = Array.isArray(parsed) ? parsed : [];
+  } catch (e) {
+    enquiryBasket = [];
+  }
+}
+
+function saveBasket() {
+  try {
+    localStorage.setItem(BASKET_STORAGE_KEY, JSON.stringify(enquiryBasket));
+  } catch (e) {}
+}
+
+function addToBasket(name, size, qty = 1) {
+  if (!name) return;
+  const cleanSize = size || "1kg";
+  const amount = Math.max(1, Number(qty) || 1);
+  const existing = enquiryBasket.find((item) => item.name === name && item.size === cleanSize);
+  if (existing) {
+    existing.qty += amount;
+  } else {
+    enquiryBasket.push({ name, size: cleanSize, qty: amount });
+  }
+  saveBasket();
+  renderBasket();
+}
+
+function updateBasketItemQty(index, delta) {
+  const item = enquiryBasket[index];
+  if (!item) return;
+  item.qty += delta;
+  if (item.qty <= 0) {
+    enquiryBasket.splice(index, 1);
+  }
+  saveBasket();
+  renderBasket();
+}
+
+function removeBasketItem(index) {
+  enquiryBasket.splice(index, 1);
+  saveBasket();
+  renderBasket();
+}
+
+function clearBasket() {
+  enquiryBasket = [];
+  saveBasket();
+  renderBasket();
+}
+
+function renderBasket() {
+  const box = document.querySelector("#enquiryBasketBox");
+  const listEl = document.querySelector("#enquiryBasketItems");
+  const floatingBtn = document.querySelector("#floatingBasketBtn");
+  const floatingLabel = document.querySelector("#floatingBasketLabel");
+
+  const totalCount = enquiryBasket.reduce((sum, item) => sum + item.qty, 0);
+
+  if (floatingBtn && floatingLabel) {
+    floatingBtn.hidden = totalCount === 0;
+    floatingLabel.textContent =
+      currentLang === "ta"
+        ? `பட்டியலில் ${totalCount} பொருட்கள்`
+        : `${totalCount} ${totalCount === 1 ? "item" : "items"} in list`;
+  }
+
+  if (!box || !listEl) return;
+
+  if (enquiryBasket.length === 0) {
+    box.hidden = true;
+    listEl.innerHTML = "";
+    return;
+  }
+
+  box.hidden = false;
+  listEl.innerHTML = "";
+
+  enquiryBasket.forEach((item, index) => {
+    const li = document.createElement("li");
+    li.className = "basket-item-row";
+
+    const info = document.createElement("div");
+    info.className = "basket-item-info";
+    const nameSpan = document.createElement("span");
+    nameSpan.className = "basket-item-name";
+    nameSpan.textContent = item.name;
+    const sizeSpan = document.createElement("span");
+    sizeSpan.className = "basket-item-size";
+    sizeSpan.textContent = item.size;
+    info.appendChild(nameSpan);
+    info.appendChild(sizeSpan);
+
+    const controls = document.createElement("div");
+    controls.className = "basket-qty-controls";
+
+    const minusBtn = document.createElement("button");
+    minusBtn.type = "button";
+    minusBtn.className = "basket-qty-btn";
+    minusBtn.setAttribute("aria-label", "Decrease quantity");
+    minusBtn.textContent = "−";
+    minusBtn.addEventListener("click", () => updateBasketItemQty(index, -1));
+
+    const qtySpan = document.createElement("span");
+    qtySpan.textContent = String(item.qty);
+
+    const plusBtn = document.createElement("button");
+    plusBtn.type = "button";
+    plusBtn.className = "basket-qty-btn";
+    plusBtn.setAttribute("aria-label", "Increase quantity");
+    plusBtn.textContent = "+";
+    plusBtn.addEventListener("click", () => updateBasketItemQty(index, 1));
+
+    const removeBtn = document.createElement("button");
+    removeBtn.type = "button";
+    removeBtn.className = "basket-remove-btn";
+    removeBtn.setAttribute("aria-label", "Remove item");
+    removeBtn.innerHTML = "&times;";
+    removeBtn.addEventListener("click", () => removeBasketItem(index));
+
+    controls.appendChild(minusBtn);
+    controls.appendChild(qtySpan);
+    controls.appendChild(plusBtn);
+    controls.appendChild(removeBtn);
+
+    li.appendChild(info);
+    li.appendChild(controls);
+    listEl.appendChild(li);
+  });
+}
+
+function hydrateProductCards() {
+  document.querySelectorAll(".product-card").forEach((card) => {
+    const content = card.querySelector(".product-card-content");
+    const footer = card.querySelector(".product-card-footer");
+    const enquireBtn = card.querySelector(".btn-enquire-card[data-product]");
+    if (!content || !footer || !enquireBtn) return;
+
+    const prodName = enquireBtn.dataset.product;
+    const details = PRODUCT_DETAILS[prodName];
+    const sizes = details ? details.sizes : ["500g", "1kg"];
+
+    if (content.querySelector(".product-card-basket-row")) return;
+
+    const row = document.createElement("div");
+    row.className = "product-card-basket-row";
+
+    const select = document.createElement("select");
+    select.className = "pack-size-select";
+    select.setAttribute("aria-label", `${prodName} pack size`);
+    sizes.forEach((size) => {
+      const opt = document.createElement("option");
+      opt.value = size;
+      opt.textContent = size;
+      select.appendChild(opt);
+    });
+
+    const addBtn = document.createElement("button");
+    addBtn.type = "button";
+    addBtn.className = "btn-add-basket";
+    addBtn.setAttribute("data-i18n", "btn_add_list");
+    addBtn.textContent = translations[currentLang].btn_add_list || "+ Add to List";
+
+    const stopBubble = (e) => e.stopPropagation();
+    select.addEventListener("click", stopBubble);
+    select.addEventListener("keydown", stopBubble);
+
+    addBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      addToBasket(prodName, select.value, 1);
+      addBtn.classList.add("added");
+      addBtn.textContent = translations[currentLang].btn_added_list || "✓ Added";
+      setTimeout(() => {
+        addBtn.classList.remove("added");
+        addBtn.textContent = translations[currentLang].btn_add_list || "+ Add to List";
+      }, 1100);
+    });
+
+    row.appendChild(select);
+    row.appendChild(addBtn);
+    content.insertBefore(row, footer);
+  });
+}
+
+function applyProductFilters() {
+  const cards = document.querySelectorAll(".product-card");
+  const emptyState = document.querySelector("#emptyProductsState");
+  const q = activeSearchQuery.trim().toLowerCase();
+  let visibleCount = 0;
+
+  cards.forEach((card) => {
+    const catMatch = activeCategoryFilter === "all" || card.dataset.category === activeCategoryFilter;
+    let searchMatch = true;
+
+    if (q) {
+      const title = card.querySelector(".product-card-title")?.textContent || "";
+      const desc = card.querySelector(".product-card-desc")?.textContent || "";
+      const tamil = card.querySelector(".product-card-tamil-label, .oil-card-label")?.textContent || "";
+      const prodName = card.querySelector(".btn-enquire-card[data-product]")?.dataset.product || "";
+      const prodKey = card.querySelector("[data-i18n]")?.getAttribute("data-i18n") || "";
+      const taName = translations.ta?.[prodKey] || "";
+      const enName = translations.en?.[prodKey] || "";
+      const keywords = PRODUCT_DETAILS[prodName]?.keywords || "";
+
+      const haystack = `${title} ${desc} ${tamil} ${prodName} ${taName} ${enName} ${keywords}`.toLowerCase();
+      searchMatch = haystack.includes(q);
+    }
+
+    const match = catMatch && searchMatch;
+    if (match) visibleCount += 1;
+
+    card.style.transition = "opacity 0.2s ease, transform 0.2s ease";
+    card.style.display = match ? "flex" : "none";
+    card.style.opacity = match ? "1" : "0";
+    card.style.transform = match ? "scale(1)" : "scale(0.98)";
+  });
+
+  if (emptyState) {
+    emptyState.hidden = visibleCount > 0;
+  }
+}
+
 function initCategoryFilter() {
   const pills = document.querySelectorAll("#categoryFilter .cat-pill");
-  const cards = document.querySelectorAll(".product-card");
-  if (!pills.length || !cards.length) return;
+  const searchInput = document.querySelector("#productSearch");
+  const clearBtn = document.querySelector("#clearSearchBtn");
+  const resetBtn = document.querySelector("#resetFiltersBtn");
 
   pills.forEach((pill) => {
     pill.addEventListener("click", () => {
       pills.forEach((p) => p.classList.remove("active"));
       pill.classList.add("active");
-
-      const cat = pill.dataset.category;
-
-      cards.forEach((card) => {
-        const match = cat === "all" || card.dataset.category === cat;
-        card.style.transition = "opacity 0.25s ease, transform 0.25s ease";
-        card.style.opacity = "0";
-        card.style.transform = "scale(0.97)";
-
-        setTimeout(() => {
-          card.style.display = match ? "flex" : "none";
-          if (match) {
-            void card.offsetWidth;
-            card.style.opacity = "1";
-            card.style.transform = "scale(1)";
-          }
-        }, 180);
-      });
+      activeCategoryFilter = pill.dataset.category || "all";
+      applyProductFilters();
     });
   });
+
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      activeSearchQuery = searchInput.value;
+      if (clearBtn) clearBtn.hidden = !activeSearchQuery.trim();
+      applyProductFilters();
+    });
+  }
+
+  if (clearBtn && searchInput) {
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      activeSearchQuery = "";
+      clearBtn.hidden = true;
+      applyProductFilters();
+      searchInput.focus();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      activeCategoryFilter = "all";
+      activeSearchQuery = "";
+      if (searchInput) searchInput.value = "";
+      if (clearBtn) clearBtn.hidden = true;
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.category === "all"));
+      applyProductFilters();
+    });
+  }
 }
 
 /* =============================================================
@@ -596,10 +1103,20 @@ function initProductModal() {
   const modalTitle = modal.querySelector("#modalProductTitle");
   const modalDesc = modal.querySelector("#modalProductDesc");
   const modalPacks = modal.querySelector("#modalProductPacks");
+  const modalInsights = modal.querySelector("#modalProductInsights");
+  const modalProcess = modal.querySelector("#modalProductProcess");
+  const modalBenefits = modal.querySelector("#modalProductBenefits");
+  const modalStorage = modal.querySelector("#modalProductStorage");
+  const modalPackSelect = modal.querySelector("#modalPackSelect");
+  const modalQtyMinus = modal.querySelector("#modalQtyMinus");
+  const modalQtyPlus = modal.querySelector("#modalQtyPlus");
+  const modalQtyValue = modal.querySelector("#modalQtyValue");
+  const modalAddToBasketBtn = modal.querySelector("#modalAddToBasketBtn");
   const modalEnquireBtn = modal.querySelector("#modalEnquireBtn");
   const modalWhatsappBtn = modal.querySelector("#modalWhatsappBtn");
 
   let activeProductName = "";
+  let modalQty = 1;
 
   const closeModal = () => {
     modal.classList.remove("active");
@@ -615,9 +1132,14 @@ function initProductModal() {
     const desc = card.querySelector(".product-card-desc");
     const packs = card.querySelector(".product-pack-size");
     const enquireBtn = card.querySelector(".btn-enquire-card[data-product]");
+    const cardSizeSelect = card.querySelector(".pack-size-select");
 
     const titleText = title ? title.textContent.trim() : "";
     activeProductName = enquireBtn ? enquireBtn.dataset.product : titleText;
+    const details = PRODUCT_DETAILS[activeProductName];
+
+    modalQty = 1;
+    if (modalQtyValue) modalQtyValue.textContent = "1";
 
     if (modalImg && img) {
       modalImg.src = img.getAttribute("src") || "";
@@ -635,6 +1157,30 @@ function initProductModal() {
     if (modalDesc) modalDesc.textContent = desc ? desc.textContent.trim() : "";
     if (modalPacks) modalPacks.textContent = packs ? packs.textContent.trim() : "";
 
+    if (modalInsights && details) {
+      const langSuffix = currentLang === "ta" ? "ta" : "en";
+      if (modalProcess) modalProcess.textContent = details[`process_${langSuffix}`] || "";
+      if (modalBenefits) modalBenefits.textContent = details[`benefits_${langSuffix}`] || "";
+      if (modalStorage) modalStorage.textContent = details[`storage_${langSuffix}`] || "";
+      modalInsights.hidden = false;
+    } else if (modalInsights) {
+      modalInsights.hidden = true;
+    }
+
+    if (modalPackSelect) {
+      const sizes = details ? details.sizes : ["500g", "1kg"];
+      modalPackSelect.innerHTML = "";
+      sizes.forEach((sz) => {
+        const opt = document.createElement("option");
+        opt.value = sz;
+        opt.textContent = sz;
+        modalPackSelect.appendChild(opt);
+      });
+      if (cardSizeSelect && cardSizeSelect.value) {
+        modalPackSelect.value = cardSizeSelect.value;
+      }
+    }
+
     if (modalWhatsappBtn) {
       const msg = `Hello Sri Maha Ganapathi Mill, I would like to enquire about *${activeProductName || titleText}*.`;
       modalWhatsappBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
@@ -651,18 +1197,45 @@ function initProductModal() {
     card.setAttribute("role", "button");
 
     card.addEventListener("click", (e) => {
-      if (e.target.closest(".btn-enquire-card")) return;
+      if (e.target.closest(".btn-enquire-card, .btn-add-basket, .pack-size-select")) return;
       openModalFromCard(card);
     });
 
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
-        if (e.target.closest(".btn-enquire-card")) return;
+        if (e.target.closest(".btn-enquire-card, .btn-add-basket, .pack-size-select")) return;
         e.preventDefault();
         openModalFromCard(card);
       }
     });
   });
+
+  if (modalQtyMinus && modalQtyValue) {
+    modalQtyMinus.addEventListener("click", () => {
+      modalQty = Math.max(1, modalQty - 1);
+      modalQtyValue.textContent = String(modalQty);
+    });
+  }
+
+  if (modalQtyPlus && modalQtyValue) {
+    modalQtyPlus.addEventListener("click", () => {
+      modalQty += 1;
+      modalQtyValue.textContent = String(modalQty);
+    });
+  }
+
+  if (modalAddToBasketBtn) {
+    modalAddToBasketBtn.addEventListener("click", () => {
+      const selectedSize = modalPackSelect ? modalPackSelect.value : "1kg";
+      addToBasket(activeProductName, selectedSize, modalQty);
+      modalAddToBasketBtn.classList.add("added");
+      modalAddToBasketBtn.textContent = translations[currentLang].btn_added_list || "✓ Added";
+      setTimeout(() => {
+        modalAddToBasketBtn.classList.remove("added");
+        modalAddToBasketBtn.textContent = translations[currentLang].btn_add_list || "+ Add to List";
+      }, 1100);
+    });
+  }
 
   if (closeBtn) closeBtn.addEventListener("click", closeModal);
 
@@ -685,11 +1258,113 @@ function initProductModal() {
   }
 }
 
+/* =============================================================
+   7. Live Store Open/Closed Badge (IST), FAQ, PWA & Backend Sync
+   ============================================================= */
+function updateStoreStatusBadge() {
+  const badge = document.querySelector("#storeStatusBadge");
+  const rows = document.querySelectorAll("#hoursTable tr[data-day]");
+
+  const now = new Date();
+  const istTime = new Date(now.getTime() + 330 * 60 * 1000);
+  const day = istTime.getUTCDay();
+  const mins = istTime.getUTCHours() * 60 + istTime.getUTCMinutes();
+
+  rows.forEach((tr) => {
+    tr.classList.toggle("is-today", Number(tr.dataset.day) === day);
+  });
+
+  if (!badge) return;
+
+  let openMins = 7 * 60;
+  let closeMins = 20 * 60 + 30;
+  let closeLabelEn = "8:30 PM";
+  let closeLabelTa = "இரவு 8:30";
+
+  if (day === 6) {
+    closeMins = 21 * 60;
+    closeLabelEn = "9:00 PM";
+    closeLabelTa = "இரவு 9:00";
+  } else if (day === 0) {
+    openMins = 8 * 60;
+    closeMins = 13 * 60;
+    closeLabelEn = "1:00 PM";
+    closeLabelTa = "மதியம் 1:00";
+  }
+
+  const isOpen = mins >= openMins && mins < closeMins;
+  badge.classList.toggle("is-open", isOpen);
+  badge.classList.toggle("is-closed", !isOpen);
+
+  if (isOpen) {
+    badge.textContent =
+      currentLang === "ta"
+        ? `🟢 இப்போது திறந்துள்ளது · ${closeLabelTa} வரை`
+        : `🟢 Open Now · Closes ${closeLabelEn}`;
+  } else {
+    const nextOpenEn = day === 6 && mins >= closeMins ? "8:00 AM Sun" : day === 0 && mins < openMins ? "8:00 AM" : "7:00 AM";
+    const nextOpenTa = day === 6 && mins >= closeMins ? "ஞாயிறு 8:00 AM" : day === 0 && mins < openMins ? "காலை 8:00" : "காலை 7:00";
+    badge.textContent =
+      currentLang === "ta"
+        ? `🔴 இப்போது மூடப்பட்டுள்ளது · திறப்பு ${nextOpenTa}`
+        : `🔴 Closed · Opens ${nextOpenEn}`;
+  }
+}
+
+function initFaqAccordion() {
+  const buttons = document.querySelectorAll("#faqList .faq-question");
+  if (!buttons.length) return;
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      const answer = btn.nextElementSibling;
+
+      buttons.forEach((other) => {
+        other.setAttribute("aria-expanded", "false");
+        if (other.nextElementSibling) other.nextElementSibling.hidden = true;
+      });
+
+      if (!expanded && answer) {
+        btn.setAttribute("aria-expanded", "true");
+        answer.hidden = false;
+      }
+    });
+  });
+}
+
+function getEnquiryApiUrl() {
+  const { protocol, hostname, port } = window.location;
+  if (protocol === "file:") return "http://localhost:8000/api/enquiries";
+  if ((hostname === "localhost" || hostname === "127.0.0.1") && port !== "8000") {
+    return "http://localhost:8000/api/enquiries";
+  }
+  return "/api/enquiries";
+}
+
 function initEnquiryActions() {
   const form = document.querySelector("#enquiryForm");
   const successBanner = document.querySelector("#formSuccess");
+  const clearBasketBtn = document.querySelector("#clearBasketBtn");
+  const floatingBasketBtn = document.querySelector("#floatingBasketBtn");
 
-  /* Handle "Enquire Now" on product cards */
+  if (clearBasketBtn) {
+    clearBasketBtn.addEventListener("click", clearBasket);
+  }
+
+  if (floatingBasketBtn) {
+    floatingBasketBtn.addEventListener("click", () => {
+      const contactSection = document.querySelector("#contact");
+      if (contactSection) {
+        const top = contactSection.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({ top, behavior: "smooth" });
+      }
+      setTimeout(() => {
+        document.querySelector("#name")?.focus();
+      }, 450);
+    });
+  }
+
   document.querySelectorAll(".btn-enquire-card[data-product]").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.preventDefault();
@@ -698,7 +1373,6 @@ function initEnquiryActions() {
     });
   });
 
-  /* Handle Form Submit */
   if (!form) return;
 
   form.addEventListener("submit", (e) => {
@@ -706,12 +1380,31 @@ function initEnquiryActions() {
 
     const name = form.querySelector("#name")?.value.trim();
     const phone = form.querySelector("#phone")?.value.trim();
-    const product = form.querySelector("#product")?.value || "General Enquiry";
+    const selectedProduct = form.querySelector("#product")?.value || "";
     const message = form.querySelector("#message")?.value.trim() || "—";
 
     if (!name || !phone) {
-      alert("Please enter your name and phone number.");
+      alert(
+        currentLang === "ta"
+          ? "தயவுசெய்து உங்கள் பெயர் மற்றும் தொலைபேசி எண்ணை உள்ளிடவும்."
+          : "Please enter your name and phone number."
+      );
       return;
+    }
+
+    const itemsSnapshot = enquiryBasket.map((item) => ({ ...item }));
+    let itemsSection = "";
+
+    if (itemsSnapshot.length > 0) {
+      const lines = itemsSnapshot.map(
+        (item, idx) => `  ${idx + 1}. ${item.name} (${item.size}) × ${item.qty}`
+      );
+      itemsSection = `🧺 *Enquiry List:*\n${lines.join("\n")}`;
+      if (selectedProduct) {
+        itemsSection += `\n📦 Also Interested: ${selectedProduct}`;
+      }
+    } else {
+      itemsSection = `📦 Product: ${selectedProduct || "General Enquiry"}`;
     }
 
     const whatsappText = [
@@ -719,12 +1412,31 @@ function initEnquiryActions() {
       "",
       `👤 Name: ${name}`,
       `📞 Phone: ${phone}`,
-      `📦 Product: ${product}`,
+      itemsSection,
       `💬 Message: ${message}`
     ].join("\n");
 
+    try {
+      fetch(getEnquiryApiUrl(), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          phone,
+          product: selectedProduct || (itemsSnapshot.length ? "Basket Order" : "General"),
+          items: itemsSnapshot,
+          message
+        }),
+        keepalive: true
+      }).catch(() => {});
+    } catch (err) {}
+
     const encoded = encodeURIComponent(whatsappText);
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, "_blank");
+
+    if (itemsSnapshot.length > 0) {
+      clearBasket();
+    }
 
     if (successBanner) {
       form.style.display = "none";
@@ -741,14 +1453,55 @@ function initEnquiryActions() {
   });
 }
 
+function initInstallPrompt() {
+  const installBtn = document.querySelector("#installAppBtn");
+  if (!installBtn) return;
+
+  let deferredPrompt = null;
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBtn.hidden = false;
+  });
+
+  installBtn.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    try {
+      await deferredPrompt.userChoice;
+    } catch (err) {}
+    deferredPrompt = null;
+    installBtn.hidden = true;
+  });
+
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null;
+    installBtn.hidden = true;
+  });
+}
+
+function registerServiceWorker() {
+  if ("serviceWorker" in navigator && (window.location.protocol === "http:" || window.location.protocol === "https:")) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+}
+
 /* =============================================================
    Initialize Everything
    ============================================================= */
 document.addEventListener("DOMContentLoaded", () => {
+  loadBasket();
+  hydrateProductCards();
   initLanguage();
   initMobileNav();
   initSmoothScroll();
   initCategoryFilter();
   initProductModal();
+  initFaqAccordion();
+  updateStoreStatusBadge();
+  setInterval(updateStoreStatusBadge, 60000);
   initEnquiryActions();
+  initInstallPrompt();
+  registerServiceWorker();
 });

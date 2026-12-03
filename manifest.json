@@ -1,8 +1,10 @@
 {
+  "id": "./",
   "name": "Sri Maha Ganapathi Flour & Oil Mill",
   "short_name": "Ganapathi Mill",
   "description": "Traditional Stone-Ground Flours, Spices & 100% Pure Mara Chekku Oils in Muthupettai since 1985.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#fcfaf7",
   "theme_color": "#b35438",
@@ -10,16 +12,22 @@
   "lang": "en-IN",
   "icons": [
     {
-      "src": "images/logo-badge.jpg",
+      "src": "images/icon-192.png",
       "sizes": "192x192",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "images/logo-badge.jpg",
+      "src": "images/icon-512.png",
       "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

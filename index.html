@@ -31,8 +31,66 @@ hi
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/style.css?v=3">
 
+  <!-- PWA & Mobile App Meta -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Ganapathi Mill">
+
   <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="images/logo-badge.jpg">
+  <link rel="icon" type="image/png" href="images/icon-192.png">
+
+  <!-- LocalBusiness Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Sri Maha Ganapathi Flour & Oil Mill",
+      "alternateName": "ஸ்ரீ மகாகணபதி பிளவர் & ஆயில் மில்",
+      "description": "Traditional stone-ground flours, aromatic spices, custom grinding, and 100% pure Mara Chekku cold-pressed oils in Muthupettai since 1985.",
+      "image": "images/logo-badge.jpg",
+      "telephone": "+91-97504-93150",
+      "email": "srimahaganapathimill@gmail.com",
+      "foundingDate": "1985",
+      "priceRange": "₹",
+      "paymentAccepted": "Cash, UPI, Google Pay, PhonePe",
+      "currenciesAccepted": "INR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Thurapathi Kovil Mannarkudi Road, Hospital Street, Opp. Sandhai",
+        "addressLocality": "Muthupettai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "614704",
+        "addressCountry": "IN"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Muthupettai, Thiruvarur District"
+      },
+      "hasMap": "https://maps.app.goo.gl/18yQecDKu6Kk4S4h8",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:00",
+          "closes": "20:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "07:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "08:00",
+          "closes": "13:00"
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body>
@@ -54,10 +112,15 @@ hi
         <li><a href="#hero" class="active" data-i18n="nav_home">Home</a></li>
         <li><a href="#products" data-i18n="nav_products">Products</a></li>
         <li><a href="#story" data-i18n="nav_story">Our story</a></li>
+        <li><a href="#mill-gallery" data-i18n="nav_mill">Our Mill</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
         <li><a href="#contact" data-i18n="nav_enquire">Enquire</a></li>
       </ul>
 
       <div class="nav-actions">
+        <button type="button" class="install-app-btn" id="installAppBtn" data-i18n="btn_install_app" hidden>
+          📲 Install App
+        </button>
         <button class="lang-pill-btn" id="langToggleBtn" aria-label="Switch Language">
           <span id="langBtnLabel">தமிழ்</span>
         </button>
@@ -168,14 +231,24 @@ hi
         </a>
       </div>
 
-      <!-- Category Filter Pills -->
-      <div class="category-filter-pills" id="categoryFilter">
-        <button class="cat-pill active" data-category="all" data-i18n="cat_all">All Products</button>
-        <button class="cat-pill" data-category="oil" data-i18n="cat_oil">Mara Chekku Oils</button>
-        <button class="cat-pill" data-category="flour" data-i18n="cat_flour">Flours &amp; Grains</button>
-        <button class="cat-pill" data-category="rice" data-i18n="cat_rice">Rice Products</button>
-        <button class="cat-pill" data-category="spice" data-i18n="cat_spice">Spices &amp; Masala</button>
-        <button class="cat-pill" data-category="special" data-i18n="cat_special">Specials</button>
+      <!-- Search + Category Filter Toolbar -->
+      <div class="products-toolbar">
+        <div class="product-search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="search" id="productSearch" class="product-search-input"
+            placeholder="Search flours, oils, spices... (e.g., ragi, nallennai, மஞ்சள்)"
+            data-i18n-placeholder="search_ph" aria-label="Search products">
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>&times;</button>
+        </div>
+
+        <div class="category-filter-pills" id="categoryFilter">
+          <button class="cat-pill active" data-category="all" data-i18n="cat_all">All Products</button>
+          <button class="cat-pill" data-category="oil" data-i18n="cat_oil">Mara Chekku Oils</button>
+          <button class="cat-pill" data-category="flour" data-i18n="cat_flour">Flours &amp; Grains</button>
+          <button class="cat-pill" data-category="rice" data-i18n="cat_rice">Rice Products</button>
+          <button class="cat-pill" data-category="spice" data-i18n="cat_spice">Spices &amp; Masala</button>
+          <button class="cat-pill" data-category="special" data-i18n="cat_special">Specials</button>
+        </div>
       </div>
 
       <!-- Product Grid -->
@@ -482,6 +555,12 @@ hi
         </article>
 
       </div>
+
+      <!-- Empty Search State -->
+      <div class="products-empty-state" id="emptyProductsState" hidden>
+        <p data-i18n="search_empty">No matching products found. Try another keyword or view all products.</p>
+        <button type="button" class="btn-enquire-card" id="resetFiltersBtn" data-i18n="search_reset">Show All Products</button>
+      </div>
     </div>
   </section>
 
@@ -509,6 +588,85 @@ hi
           <img src="images/logo-badge.jpg" alt="Sri Maha Ganapathi Mill Logo" loading="lazy"
             style="object-fit: contain; background: #fdf8f2; padding: 2rem;">
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5B. Inside Our Mill & Purity Process Gallery
+       ============================================================ -->
+  <section class="mill-gallery-section" id="mill-gallery">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-eyebrow" data-i18n="mill_eyebrow">INSIDE OUR MILL</span>
+          <h2 class="section-title" data-i18n="mill_title">Traditional Craft &amp; Purity Process</h2>
+        </div>
+        <p class="mill-subtitle" data-i18n="mill_subtitle">
+          From carefully cleaned whole grains and sun-dried spices to slow stone grinding and wooden Mara Chekku oil extraction.
+        </p>
+      </div>
+
+      <!-- 3-Step Purity Process -->
+      <div class="process-steps-grid">
+        <div class="process-step-card">
+          <span class="process-step-num">01</span>
+          <h3 data-i18n="step1_title">Clean &amp; Sun-Dry</h3>
+          <p data-i18n="step1_desc">Whole grains, chillies, and oilseeds are hand-sorted and naturally sun-dried before milling.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">02</span>
+          <h3 data-i18n="step2_title">Stone &amp; Wooden Chekku</h3>
+          <p data-i18n="step2_desc">Low-heat stone grinding and traditional wooden Mara Chekku retain natural oils, vitamins, and aroma.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">03</span>
+          <h3 data-i18n="step3_title">Fresh Daily Packing</h3>
+          <p data-i18n="step3_desc">Ground and pressed fresh daily in small batches with zero chemicals, bleaching, or preservatives.</p>
+        </div>
+      </div>
+
+      <!-- 4-Photo Mill Gallery -->
+      <div class="mill-gallery-grid">
+        <figure class="mill-gallery-card">
+          <div class="mill-gallery-img-wrap">
+            <img src="images/flour-machine.png" alt="Traditional Stone Flour Mill Machine - Sri Maha Ganapathi" loading="lazy">
+          </div>
+          <figcaption>
+            <h4 data-i18n="gal1_title">Stone Flour Grinding Unit</h4>
+            <p data-i18n="gal1_desc">Slow stone milling keeps flours cool, soft, and nutrient-rich.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="mill-gallery-card">
+          <div class="mill-gallery-img-wrap">
+            <img src="images/oil-machine.jpg" alt="Traditional Mara Chekku Wooden Oil Press" loading="lazy">
+          </div>
+          <figcaption>
+            <h4 data-i18n="gal2_title">Wooden Mara Chekku Press</h4>
+            <p data-i18n="gal2_desc">Cold-pressed extraction preserves authentic taste and antioxidants.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="mill-gallery-card">
+          <div class="mill-gallery-img-wrap">
+            <img src="images/cold-pressed-oils.jpg" alt="100% Pure Cold-Pressed Coconut, Sesame, and Groundnut Oils" loading="lazy">
+          </div>
+          <figcaption>
+            <h4 data-i18n="gal3_title">Unrefined Chekku Oils</h4>
+            <p data-i18n="gal3_desc">Freshly extracted coconut, sesame, and groundnut oils bottled pure.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="mill-gallery-card">
+          <div class="mill-gallery-img-wrap">
+            <img src="images/masala-spices.jpg" alt="Freshly Ground South Indian Spices and Masala Powders" loading="lazy">
+          </div>
+          <figcaption>
+            <h4 data-i18n="gal4_title">Aromatic Spice Milling</h4>
+            <p data-i18n="gal4_desc">Single-batch chilli, turmeric, coriander, and signature sambar blends.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -624,6 +782,70 @@ hi
   </section>
 
   <!-- ============================================================
+       7B. Frequently Asked Questions (Bilingual EN / TA)
+       ============================================================ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div style="text-align: center; max-width: 680px; margin: 0 auto 2.75rem;">
+        <span class="section-eyebrow" data-i18n="faq_badge">COMMON QUESTIONS</span>
+        <h2 class="section-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span data-i18n="faq1_q">Can we bring our own coconut, sesame, or chillies for custom milling?</span>
+            <span class="faq-chevron" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p data-i18n="faq1_a">Yes! We do custom stone grinding and Mara Chekku oil extraction for your own sun-dried chilli, coriander, rice, wheat, coconut, sesame (ellu), and groundnut stocks.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span data-i18n="faq2_q">What is the minimum quantity for custom grinding or oil pressing?</span>
+            <span class="faq-chevron" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p data-i18n="faq2_a">For flours and spices, you can bring as little as 1 kg. For Mara Chekku oil extraction (coconut, sesame, groundnut), we recommend at least 5–10 kg of dried kernel/seeds for best oil yield.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span data-i18n="faq3_q">How long do Mara Chekku oils and fresh flours stay fresh?</span>
+            <span class="faq-chevron" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p data-i18n="faq3_a">Since we add zero preservatives, stone-ground flours stay freshest for 3–4 weeks in an airtight container. Unrefined Mara Chekku oils stay fresh for 4–6 months in a cool, dry place away from direct sunlight.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span data-i18n="faq4_q">Do you take bulk orders for hotels, weddings, and temple functions?</span>
+            <span class="faq-chevron" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p data-i18n="faq4_a">Yes, we regularly supply fresh flours, sambar powder, and pure Mara Chekku oils in bulk (5kg / 5L and custom packs) to hotels, caterers, and family functions in and around Muthupettai.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span data-i18n="faq5_q">How can I check today's fresh stock or place an enquiry?</span>
+            <span class="faq-chevron" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p data-i18n="faq5_a">Add your required items to the Enquiry List above or message us directly on WhatsApp (+91 97504 93150). We confirm today's fresh batch availability and readiness quickly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
        8. Store Information & Structured Enquiry Form
        ============================================================ -->
   <section class="contact-section" id="contact">
@@ -643,41 +865,53 @@ hi
               Sri Maha Ganapathi Flour &amp; Oil Mill, Thurapathi Kovil Mannarkudi Road, Hospital Street, Opp. Sandhai
               (சந்தை எதிர்புறம்), Muthupettai, Tamil Nadu - 614704
             </p>
+            <div class="map-embed-wrap">
+              <iframe
+                title="Sri Maha Ganapathi Flour and Oil Mill Location Map"
+                src="https://maps.google.com/maps?q=Sri+Maha+Ganapathi+Flour+%26+Oil+Mill+Muthupettai+614704&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
             <a href="https://maps.app.goo.gl/18yQecDKu6Kk4S4h8" target="_blank" rel="noopener noreferrer"
-              class="btn-enquire-card" style="display: inline-flex;">
+              class="btn-enquire-card" style="display: inline-flex; margin-top: 0.9rem;">
               <span>📍</span>
-              <span>Open in Google Maps &rarr;</span>
+              <span data-i18n="btn_open_maps">Open in Google Maps &rarr;</span>
             </a>
           </div>
 
           <div class="info-card-block">
-            <h3><span>🕒</span> <span data-i18n="store_hours_title">Business Hours</span></h3>
-            <table class="hours-table">
-              <tr>
+            <div class="hours-header-row">
+              <h3><span>🕒</span> <span data-i18n="store_hours_title">Business Hours</span></h3>
+              <span class="store-status-badge" id="storeStatusBadge"></span>
+            </div>
+            <table class="hours-table" id="hoursTable">
+              <tr data-day="1">
                 <td data-i18n="hours_mon">Monday</td>
                 <td>7:00 AM – 8:30 PM</td>
               </tr>
-              <tr>
+              <tr data-day="2">
                 <td data-i18n="hours_tue">Tuesday</td>
                 <td>7:00 AM – 8:30 PM</td>
               </tr>
-              <tr>
+              <tr data-day="3">
                 <td data-i18n="hours_wed">Wednesday</td>
                 <td>7:00 AM – 8:30 PM</td>
               </tr>
-              <tr>
+              <tr data-day="4">
                 <td data-i18n="hours_thu">Thursday</td>
                 <td>7:00 AM – 8:30 PM</td>
               </tr>
-              <tr>
+              <tr data-day="5">
                 <td data-i18n="hours_fri">Friday</td>
                 <td>7:00 AM – 8:30 PM</td>
               </tr>
-              <tr>
+              <tr data-day="6">
                 <td data-i18n="hours_sat">Saturday</td>
                 <td>7:00 AM – 9:00 PM</td>
               </tr>
-              <tr>
+              <tr data-day="0">
                 <td data-i18n="hours_sun">Sunday</td>
                 <td>8:00 AM – 1:00 PM</td>
               </tr>
@@ -731,6 +965,15 @@ hi
             WhatsApp.</p>
 
           <form id="enquiryForm">
+            <!-- Multi-Item Enquiry Basket Summary -->
+            <div class="enquiry-basket-box" id="enquiryBasketBox" hidden>
+              <div class="enquiry-basket-header">
+                <span class="enquiry-basket-title" data-i18n="basket_title">🧺 Your Enquiry List</span>
+                <button type="button" class="basket-clear-btn" id="clearBasketBtn" data-i18n="basket_clear">Clear All</button>
+              </div>
+              <ul class="enquiry-basket-items" id="enquiryBasketItems"></ul>
+            </div>
+
             <div class="form-two-col">
               <div class="form-field-group">
                 <label for="name" data-i18n="form_name_label">Your Name *</label>
@@ -865,11 +1108,45 @@ hi
       <div class="product-modal-body">
         <h3 class="product-modal-title" id="modalProductTitle"></h3>
         <p class="product-modal-desc" id="modalProductDesc"></p>
+
+        <div class="product-modal-insights" id="modalProductInsights" hidden>
+          <div class="modal-insight-row">
+            <strong data-i18n="modal_process_lbl">Method:</strong>
+            <span id="modalProductProcess"></span>
+          </div>
+          <div class="modal-insight-row">
+            <strong data-i18n="modal_benefit_lbl">Benefits:</strong>
+            <span id="modalProductBenefits"></span>
+          </div>
+          <div class="modal-insight-row">
+            <strong data-i18n="modal_storage_lbl">Storage:</strong>
+            <span id="modalProductStorage"></span>
+          </div>
+        </div>
+
         <div class="product-modal-packs">
           <span class="product-modal-packs-label" data-i18n="modal_pack_label">Available Packs</span>
           <span class="product-pack-size" id="modalProductPacks"></span>
         </div>
+
+        <div class="product-modal-order-controls">
+          <div class="modal-control-group">
+            <label for="modalPackSelect" data-i18n="modal_select_pack">Pack Size</label>
+            <select id="modalPackSelect" class="pack-size-select"></select>
+          </div>
+          <div class="modal-control-group">
+            <span class="modal-control-lbl" data-i18n="modal_qty_lbl">Qty</span>
+            <div class="qty-stepper">
+              <button type="button" id="modalQtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span id="modalQtyValue">1</span>
+              <button type="button" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+        </div>
+
         <div class="product-modal-actions">
+          <button type="button" class="btn-add-basket product-modal-add" id="modalAddToBasketBtn"
+            data-i18n="btn_add_list">+ Add to List</button>
           <button type="button" class="btn-enquire-card product-modal-enquire" id="modalEnquireBtn"
             data-i18n="btn_enquire">Enquire Now</button>
           <a href="https://wa.me/919750493150" target="_blank" rel="noopener noreferrer"
@@ -878,6 +1155,13 @@ hi
       </div>
     </div>
   </div>
+
+  <!-- Floating Enquiry List Pill -->
+  <button type="button" class="floating-basket-pill" id="floatingBasketBtn" hidden>
+    <span>🧺</span>
+    <span id="floatingBasketLabel">0 items in list</span>
+    <span>&rarr;</span>
+  </button>
 
   <!-- Floating WhatsApp Action Button -->
   <a href="https://wa.me/919750493150?text=Hello%20Sri%20Maha%20Ganapathi%20Mill,%20I%20would%20like%20to%20enquire%20about%20your%20products."
