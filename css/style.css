@@ -53,6 +53,10 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+section[id] {
+  scroll-margin-top: 84px;
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-main);
@@ -168,7 +172,7 @@ button {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: clamp(1rem, 1.8vw, 1.75rem);
   list-style: none;
 }
 
@@ -179,6 +183,7 @@ button {
   transition: color 0.2s ease;
   position: relative;
   padding: 0.3rem 0;
+  white-space: nowrap;
 }
 
 .nav-menu a:hover,
@@ -256,7 +261,7 @@ button {
 }
 
 /* Mobile Nav Drawer */
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   .nav-menu {
     position: fixed;
     top: var(--nav-height);
@@ -2122,8 +2127,12 @@ button {
   .floating-basket-pill {
     bottom: 1.25rem;
     left: 1.15rem;
-    padding: 0.68rem 1rem;
+    max-width: calc(100vw - 6.2rem);
+    padding: 0.68rem 0.95rem;
     font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
 

@@ -241,7 +241,8 @@ const translations = {
     modal_benefit_lbl: "Benefits:",
     modal_storage_lbl: "Storage:",
     modal_select_pack: "Pack Size",
-    modal_qty_lbl: "Qty"
+    modal_qty_lbl: "Qty",
+    btn_open_whatsapp: "Open WhatsApp 💬"
   },
 
   ta: {
@@ -480,7 +481,8 @@ const translations = {
     modal_benefit_lbl: "நன்மைகள்:",
     modal_storage_lbl: "சேமிப்பு:",
     modal_select_pack: "அளவு",
-    modal_qty_lbl: "எண்ணிக்கை"
+    modal_qty_lbl: "எண்ணிக்கை",
+    btn_open_whatsapp: "வாட்ஸ்அப் திறக்க 💬"
   }
 };
 
@@ -995,12 +997,15 @@ function applyProductFilters() {
       const desc = card.querySelector(".product-card-desc")?.textContent || "";
       const tamil = card.querySelector(".product-card-tamil-label, .oil-card-label")?.textContent || "";
       const prodName = card.querySelector(".btn-enquire-card[data-product]")?.dataset.product || "";
-      const prodKey = card.querySelector("[data-i18n]")?.getAttribute("data-i18n") || "";
+      const prodKey = card.querySelector(".product-card-title[data-i18n]")?.getAttribute("data-i18n") || "";
+      const descKey = card.querySelector(".product-card-desc[data-i18n]")?.getAttribute("data-i18n") || "";
       const taName = translations.ta?.[prodKey] || "";
       const enName = translations.en?.[prodKey] || "";
+      const taDesc = translations.ta?.[descKey] || "";
+      const enDesc = translations.en?.[descKey] || "";
       const keywords = PRODUCT_DETAILS[prodName]?.keywords || "";
 
-      const haystack = `${title} ${desc} ${tamil} ${prodName} ${taName} ${enName} ${keywords}`.toLowerCase();
+      const haystack = `${title} ${desc} ${tamil} ${prodName} ${taName} ${enName} ${taDesc} ${enDesc} ${keywords}`.toLowerCase();
       searchMatch = haystack.includes(q);
     }
 
@@ -1181,16 +1186,26 @@ function initProductModal() {
       }
     }
 
-    if (modalWhatsappBtn) {
-      const msg = `Hello Sri Maha Ganapathi Mill, I would like to enquire about *${activeProductName || titleText}*.`;
-      modalWhatsappBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-    }
+    updateModalWhatsappLink();
 
     modal.classList.add("active");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
     if (closeBtn) closeBtn.focus();
   };
+
+  function updateModalWhatsappLink() {
+    if (!modalWhatsappBtn) return;
+    const selectedSize = modalPackSelect ? modalPackSelect.value : "";
+    const prodLabel = activeProductName || (modalTitle ? modalTitle.textContent.trim() : "");
+    const sizeText = selectedSize ? ` (${selectedSize})` : "";
+    const msg = `Hello Sri Maha Ganapathi Mill, I would like to enquire about *${prodLabel}${sizeText} × ${modalQty}*.`;
+    modalWhatsappBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  }
+
+  if (modalPackSelect) {
+    modalPackSelect.addEventListener("change", updateModalWhatsappLink);
+  }
 
   document.querySelectorAll(".product-card").forEach((card) => {
     card.setAttribute("tabindex", "0");
@@ -1214,6 +1229,7 @@ function initProductModal() {
     modalQtyMinus.addEventListener("click", () => {
       modalQty = Math.max(1, modalQty - 1);
       modalQtyValue.textContent = String(modalQty);
+      updateModalWhatsappLink();
     });
   }
 
@@ -1221,6 +1237,7 @@ function initProductModal() {
     modalQtyPlus.addEventListener("click", () => {
       modalQty += 1;
       modalQtyValue.textContent = String(modalQty);
+      updateModalWhatsappLink();
     });
   }
 
@@ -1432,7 +1449,12 @@ function initEnquiryActions() {
     } catch (err) {}
 
     const encoded = encodeURIComponent(whatsappText);
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, "_blank");
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
+    const successWaLink = document.querySelector("#formSuccessWhatsapp");
+    if (successWaLink) {
+      successWaLink.href = waUrl;
+    }
+    window.open(waUrl, "_blank", "noopener,noreferrer");
 
     if (itemsSnapshot.length > 0) {
       clearBasket();
@@ -1446,7 +1468,7 @@ function initEnquiryActions() {
         form.reset();
         successBanner.classList.remove("active");
         form.style.display = "";
-      }, 5000);
+      }, 8000);
     } else {
       form.reset();
     }
@@ -1457,6 +1479,15 @@ function initInstallPrompt() {
   const installBtn = document.querySelector("#installAppBtn");
   if (!installBtn) return;
 
+  const isStandalone =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+
+  if (isStandalone) {
+    installBtn.hidden = true;
+    return;
+  }
+
   let deferredPrompt = null;
 
   window.addEventListener("beforeinstallprompt", (e) => {
@@ -1466,13 +1497,29 @@ function initInstallPrompt() {
   });
 
   installBtn.addEventListener("click", async () => {
-    if (!deferredPrompt) return;
-    deferredPrompt.prompt();
-    try {
-      await deferredPrompt.userChoice;
-    } catch (err) {}
-    deferredPrompt = null;
-    installBtn.hidden = true;
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      try {
+        await deferredPrompt.userChoice;
+      } catch (err) {}
+      deferredPrompt = null;
+      return;
+    }
+
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+    if (currentLang === "ta") {
+      alert(
+        isIOS
+          ? "ஆப்பாக சேமிக்க: Safari-ல் கீழே உள்ள Share (⬆️) பட்டனை அழுத்தி 'Add to Home Screen' தேர்ந்தெடுக்கவும்."
+          : "ஆப்பாக சேமிக்க: Browser மெனு (⋮) திறந்து 'Install App' அல்லது 'Add to Home Screen' என்பதைக் கிளிக் செய்யவும்."
+      );
+    } else {
+      alert(
+        isIOS
+          ? "To install on iPhone/iPad: Tap the Share button (⬆️) in Safari and choose 'Add to Home Screen'."
+          : "To install as an app: Open your browser menu (⋮) and tap 'Install App' or 'Add to Home Screen' (works on the live HTTPS website)."
+      );
+    }
   });
 
   window.addEventListener("appinstalled", () => {
