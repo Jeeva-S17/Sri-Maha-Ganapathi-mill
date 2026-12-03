@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "name": "Sri Maha Ganapathi Mill",
+    "established": 1985,
+    "tagline": "Where Tradition Meets Quality",
+    "motto_ta": "தரமான மாவு, நம்பகமான சேவை",
+    "location": "Thurapathi Kovil Mannarkudi Road, Hospital Street, Muthupettai, Tamil Nadu 614704"
+  },
+  "colors": {
+    "primary": "#B8860B",
+    "primary_dark": "#8B6914",
+    "primary_light": "#DAA520",
+    "accent": "#2E7D32",
+    "accent_light": "#4CAF50",
+    "dark": "#1a1a2e",
+    "light_bg": "#faf8f5",
+    "whatsapp_green": "#25D366"
+  },
+  "typography": {
+    "headings": "'Playfair Display', serif",
+    "body": "'Poppins', sans-serif",
+    "tamil": "'Noto Sans Tamil', sans-serif"
+  },
+  "features": [
+    "Bilingual support (English & Tamil)",
+    "Instant category filtering",
+    "One-click WhatsApp product enquiries",
+    "Floating WhatsApp action button",
+    "Hero animated numerical counters",
+    "Full store business hours and payment details"
+  ]
+}
+
